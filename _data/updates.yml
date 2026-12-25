@@ -1,0 +1,25 @@
+# The homepage shows the seven newest entries. Add new items at the top.
+- month: "2026-10"
+  icon: 🏅
+  text: >-
+    Honored to be named a [STAT Wunderkind](https://www.statnews.com/wunderkinds/divya-shanmugam/)!
+- month: "2026-10"
+  icon: 🏅
+  text: >-
+    We received an award from Google.org to accelerate scientific discovery by interpreting foundation models.
+- month: "2026-09"
+  icon: 📄
+  text: >-
+    Our work on [gaming in Medicare Advantage](https://arxiv.org/abs/2606.18867) will appear at *NeurIPS 2026*. Congratulations to Jivat Kaur!
+- month: "2026-07"
+  icon: 📄
+  text: >-
+    Our work on [identifying insurers who upcode from large-scale CMS datasets](https://academic.oup.com/healthaffairsscholar/article/4/9/qxag209/8790647) will appear in *Health Affairs Scholar*. Congratulations to Trenton Chang!
+- month: "2026-07"
+  icon: 📄
+  text: >-
+    Our work on [machine learning in Medicare Advantage risk adjustment](https://www.healthaffairs.org/content/forefront/trillion-dollar-algorithm-lessons-machine-learning-ma-risk-adjustment) will appear in *Health Affairs Forefront*.
+- month: "2026-03"
+  icon: 📄
+  text: >-
+    Our work on [responsibly removing race from clinical algorithms](/publications.html#selected-publications) will appear in *Nature Health*.

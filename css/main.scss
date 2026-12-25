@@ -15,7 +15,7 @@
 }
 
 ::view-transition {
-    background: #FFF9F4;
+    background: $paper;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -47,13 +47,14 @@
 }
 
 #author-name {
+    font-weight: 500;
     font-family: "Lora", serif;
 }
 
 #author-name:hover,
 #author-name:focus-visible {
     text-decoration: none;
-    color: #62564c;
+    color: $accent;
 }
 
 body,
@@ -115,7 +116,7 @@ text-decoration: none;
     a:visited,
     a:hover,
     a:focus {
-        color: #000;
+        color: #242A33;
     }
 }
 
@@ -133,7 +134,7 @@ text-decoration: none;
     li.nav-list:not(:last-child)::after {
         content: "/";
         margin-left: 10px;
-        color: #a69b92;
+        color: #98A2B1;
     }
 
     a {
@@ -196,7 +197,7 @@ text-decoration: none;
     }
 
     .publication-authors {
-        color: #625b55;
+        color: $muted;
         font-size: 0.94em;
     }
 }
@@ -220,20 +221,37 @@ text-decoration: none;
         display: block;
         margin-top: 3px;
         font-size: 0.85em;
-        color: #756c64;
+        color: $muted;
     }
 }
 
-/* A modest size increase across the site. */
+::selection {
+    background: mix($accent, $paper, 16%);
+}
+
+a:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 3px;
+}
+
+a:hover {
+    color: darken($accent, 12%);
+    text-underline-offset: 0.16em;
+}
+
+.content h2 {
+    font-family: "Lora", serif;
+    font-weight: 600;
+    color: #242A33;
+}
+
 .content.biography > p {
     text-align: left;
 }
 
 .research-emphasis {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 3px;
-    text-decoration-color: rgba(51, 51, 51, 0.35);
+    font-weight: 600;
+    background: linear-gradient(transparent 74%, rgba($accent, 0.14) 74%);
 }
 
 .content.biography a[href^="mailto:"] {
@@ -252,7 +270,7 @@ text-decoration: none;
 body {
     font-size: 19px;
     line-height: 1.55;
-    color: #333;
+    color: $ink;
     padding-bottom: 0;
 }
 
@@ -264,8 +282,8 @@ body {
     clear: both;
     padding: 24px 0 40px;
     font-size: 0.85em;
-    color: #756c64;
-    border-top: 1px solid rgba(117, 108, 100, 0.2);
+    color: $muted;
+    border-top: 1px solid $rule;
 }
 
 .page-frame:has(.contact-footer) > .content {
@@ -327,15 +345,15 @@ body {
 #navbar-photo {
     display: block;
     float: right;
-    width: 220px;
+    width: 208px;
     max-width: none;
-    margin: 0 0 24px 28px;
+    margin: 0 0 20px 32px;
     padding: 0;
 }
 
 #author-name {
     display: block;
-    color: #000;
+    color: #242A33;
     float: none;
     width: auto;
     padding: 0;
@@ -384,4 +402,56 @@ body {
         justify-content: center;
         text-align: center;
     }
+}
+
+.updates {
+    clear: both;
+    margin-top: 2em;
+    border-top: 1px solid $rule;
+    font-size: 0.95em;
+
+    h2 {
+        font-size: 1.35em;
+        margin: 1em 0 0.65em;
+    }
+
+    ul {
+        max-height: 11.75em;
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: mix($accent, $paper, 60%) transparent;
+        padding: 0 0.75em 0 0;
+        margin: 0;
+
+        &:focus-visible {
+            outline: 2px solid $accent;
+            outline-offset: 4px;
+        }
+    }
+
+    li:first-child {
+        margin-top: 0;
+    }
+
+    ul > li {
+        display: grid;
+        grid-template-columns: max-content 1.1em 1fr;
+        gap: 0.5em;
+        margin: 0.75em 0;
+    }
+
+    .news-icon {
+        font-size: 0.85em;
+        line-height: 1.8;
+    }
+
+    time {
+        white-space: nowrap;
+        color: $muted;
+        font: 0.8em/1.95 "SF Mono", Menlo, monospace;
+    }
+}
+
+.citations {
+    white-space: nowrap;
 }
